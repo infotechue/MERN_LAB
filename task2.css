@@ -1,0 +1,32 @@
+aside{
+
+    float:left;
+    width: 30%;
+    background-color: #f1f1f1;
+    padding: 20px;
+
+}
+main{
+    width: 60%;
+    float:left;
+    background-color: #a95656;
+    padding: 20px;
+
+}
+nav>ul>li{
+
+    float:left;
+    width: 30%;
+    background-color: #e6c6c6;
+    padding: 20px;
+    display: inline;
+    align-items: center;
+}
+footer{
+    clear:left;
+    float:left;
+    width: 100%;
+    background-color: #f1f1f1;
+    padding: 20px;
+
+}
